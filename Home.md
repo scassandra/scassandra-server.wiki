@@ -1,1 +1,2 @@
-Welcome to the scassandra-server wiki!
+Getting started:
+
