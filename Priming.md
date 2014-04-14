@@ -16,7 +16,8 @@ htt://host:adminPort/prime is the endpoint for priming. All primes are HTTP POST
 
 > {
 >   "when": { 
->     "query" :"select * from people"
+>     "query" :"select * from people",
+>     "consistency" : ["ONE", "TWO"]
 >   },
 >   "then": { 
 >     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
@@ -29,8 +30,7 @@ By default the above priming primes for queries regardless of consistency.
 
 > {
 >   "when": { 
->     "query" :"select * from people",
->     "consistency" : ["ONE", "TWO"]
+>     "query" :"select * from people"
 >   }, 
 >   "then": { 
 >     "result" : "read_request_timeout" 
