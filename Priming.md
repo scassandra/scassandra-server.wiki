@@ -4,7 +4,9 @@ htt://host:adminPort/prime is the endpoint for priming. All primes are HTTP POST
 
 ## Priming a successful response:
 > {
->   "when":"select * from people", 
+>   "when": { 
+>     "query" :"select * from people"
+>   },
 >   "then": { 
 >     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
 >   }
@@ -12,7 +14,9 @@ htt://host:adminPort/prime is the endpoint for priming. All primes are HTTP POST
 
 ## Priming an unsuccessful response: 
 > {
->   "when":"select * from people", 
+>   "when": { 
+>     "query" :"select * from people"
+>   }, 
 >   "then": { 
 >     "result" : "read_request_timeout" 
 >   }
@@ -25,7 +29,9 @@ Where result can be:
 
 ## Priming column types:
 > {
->   "when":"select * from people", 
+>   "when": { 
+>     "query" :"select * from people"
+>   },
 >   "then": { 
 >     "rows" :[{"name":"Chris", "age":28}, {"name":"Alexandra", "age":24}] ,
 >     "column_types" : { "name" : "varchar" , "age": "int"}
