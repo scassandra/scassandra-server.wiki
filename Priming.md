@@ -12,10 +12,25 @@ htt://host:adminPort/prime is the endpoint for priming. All primes are HTTP POST
 >   }
 > }
 
-## Priming an unsuccessful response: 
+## Priming specific consistencies
+
 > {
 >   "when": { 
 >     "query" :"select * from people"
+>   },
+>   "then": { 
+>     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
+>   }
+> }
+
+## Priming an unsuccessful response: 
+
+By default the above priming primes for queries regardless of consistency.
+
+> {
+>   "when": { 
+>     "query" :"select * from people",
+>     "consistency" : ["ONE", "TWO"]
 >   }, 
 >   "then": { 
 >     "result" : "read_request_timeout" 
