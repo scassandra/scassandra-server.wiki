@@ -1,2 +1,3 @@
 - How to prime particular column types (see PrimingCqlTypesTest)
 - How to start the JAR
+- All JSON primitive types are strings
