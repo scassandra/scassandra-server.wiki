@@ -43,6 +43,9 @@ Where result can be:
 * unavailable
 
 ## Priming column types:
+
+By default all column types are varchars.
+
 > {
 >   "when": { 
 >     "query" :"select * from people"
