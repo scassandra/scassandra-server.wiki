@@ -1,0 +1,1 @@
+- How to prime particular column types
