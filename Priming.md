@@ -44,7 +44,7 @@ Where result can be:
 
 ## Priming column types:
 
-By default all column types are varchars.
+By default all column types are varchars. To specify a specific column type add the column_types object to your then object.
 
 > {
 >   "when": { 
