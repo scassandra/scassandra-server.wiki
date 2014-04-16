@@ -1,1 +1,2 @@
 - How to prime particular column types
+- How to start the JAR
