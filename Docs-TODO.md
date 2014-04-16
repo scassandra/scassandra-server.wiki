@@ -1,2 +1,2 @@
-- How to prime particular column types
+- How to prime particular column types (see PrimingCqlTypesTest)
 - How to start the JAR
