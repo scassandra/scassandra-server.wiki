@@ -1,6 +1,6 @@
 Scassandra opens a second port for priming and activity capture. 
 
-htt://host:adminPort/prime is the endpoint for priming. All primes are HTTP POSTs with the following JSON payloads:
+http://host:adminPort/prime is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
 
 ## Priming a successful response:
 > {
