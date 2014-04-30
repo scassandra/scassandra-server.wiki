@@ -4,7 +4,7 @@ The server is an executable jar file and can be started with the following comma
 
 The default ports are:
 * Cassandra Binary Port: 8042
-* Admin/Priming Port: 8042
+* Admin/Priming Port: 8043
 
 To override the ports pass in the binary port followed by the admin port e.g:
 
