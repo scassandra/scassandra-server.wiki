@@ -18,7 +18,7 @@ Then add the Scassandra Java client to your test dependencies. The Java client h
 
 To see how to use Scassandra in your Java unit and integration tests see the following example project:
 
-[Scassnadra Java Example](https://github.com/chbatey/scassandra-example-java)
+[Scassandra Java Example](https://github.com/chbatey/scassandra-example-java)
 
 And particularly the ExampleDaoTest:
 
