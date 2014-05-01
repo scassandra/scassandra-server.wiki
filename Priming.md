@@ -78,3 +78,9 @@ Where the types can be [CQL types](http://www.datastax.com/documentation/cql/3.1
 When priming for the same query with different consistencies be sure that two different primes do not overlap. E.g One prime for query X for consistencies ONE and TWO and another for the same query X with consistency TWO. This will result in the following error message and a HTTP 405.
 
 > { "errorMessage":"Conflicting Primes", "existingPrimes": ...}
+
+## Seeing your existing primes
+
+Do a GET to http://host:adminPort/prime 
+
+This will include a list of all primes you have sent to the server with the defaults filled in.
