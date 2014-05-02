@@ -2,19 +2,19 @@ To depend on the Java client for Scassandra using Gradle add the following two s
 
 Add the scassandra repo to your repositories:
 
-> `repositories {`
->     `maven {`
->         `url "https://raw.githubusercontent.com/scassandra/scassandra-repo/master/snapshots"`
->     `}`
-> `}`
+> repositories {
+>     maven {
+>         url "https://raw.githubusercontent.com/scassandra/scassandra-repo/master/snapshots"
+>     }
+> }
 
 Currently there is only a SNAPSHOT release.
 
 Then add the Scassandra Java client to your test dependencies. The Java client has Scassandra has a transitive dependency.
 
-> `dependencies {`
->     `testCompile 'org.scassandra:java-client:0.0-SNAPSHOT'`
-> `}`
+> dependencies {
+>     testCompile 'org.scassandra:java-client:0.0-SNAPSHOT'
+> }
 
 To see how to use Scassandra in your Java unit and integration tests see the following example project:
 
