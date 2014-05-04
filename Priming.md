@@ -31,14 +31,17 @@ http://host:adminPort/prime-single is the endpoint for priming. To create primes
 
 By default the above priming primes for queries regardless of consistency.
 
-> {
->   "when": { 
->     "query" :"select * from people"
->   }, 
->   "then": { 
->     "result" : "read_request_timeout" 
->   }
-> }
+```json
+
+ {
+   "when": { 
+     "query" :"select * from people"
+   }, 
+   "then": { 
+     "result" : "read_request_timeout" 
+   }
+}
+```
 
 Where result can be:
 * read_request_timeout
