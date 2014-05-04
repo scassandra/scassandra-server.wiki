@@ -1,5 +1,3 @@
-## HowTo: Prime the cluster name 
-
 If your application verifies the cluster name on connection you'll need to prime the cluster name. 
 The Java Datastax Driver looks in the system.local table for the cluster_name. This method has been tested with the Java Datastax drivers version 1 and 2. If you're using a different driver and want to see how it discovers the cluster_name so you can mock it you can see the queries it makes on startup by getting the recorded queries from Scassandra.
 
