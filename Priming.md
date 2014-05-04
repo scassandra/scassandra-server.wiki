@@ -25,14 +25,13 @@ http://host:adminPort/prime-single is the endpoint for priming. To create primes
    "then": { 
      "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
    }
-> }
+ }
 ```
 ## Priming an unsuccessful response: 
 
 By default the above priming primes for queries regardless of consistency.
 
 ```json
-
  {
    "when": { 
      "query" :"select * from people"
