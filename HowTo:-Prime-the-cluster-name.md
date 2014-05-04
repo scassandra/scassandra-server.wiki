@@ -11,7 +11,7 @@ The Java Datastax Driver looks in the system.local table for the cluster_name. T
   "then": {
     "rows": [
       {
-        "cluster_name": "ACCluster",
+        "cluster_name": "custom cluster name",
         "partitioner": "org.apache.cassandra.dht.Murmur3Partitioner",
         "data_center": "dc1",
         "rack": "rc1",
