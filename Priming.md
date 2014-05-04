@@ -3,27 +3,30 @@ Scassandra opens a second port for priming and activity capture.
 http://host:adminPort/prime-single is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
 
 ## Priming a successful response:
-> {
->   "when": { 
->     "query" :"select * from people"
->   },
->   "then": { 
->     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
->   }
-> }
+```json
+ {
+   "when": { 
+     "query" :"select * from people"
+   },
+   "then": { 
+     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
+   }
+ }
+```
 
 ## Priming specific consistencies
 
-> {
->   "when": { 
->     "query" :"select * from people",
->     "consistency" : ["ONE", "TWO"]
->   },
->   "then": { 
->     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
->   }
+```json
+ {
+   "when": { 
+     "query" :"select * from people",
+     "consistency" : ["ONE", "TWO"]
+   },
+   "then": { 
+     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
+   }
 > }
-
+```
 ## Priming an unsuccessful response: 
 
 By default the above priming primes for queries regardless of consistency.
