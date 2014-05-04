@@ -49,16 +49,17 @@ Where result can be:
 
 By default all column types are varchars. To specify a specific column type add the column_types object to your then object.
 
-> {
->   "when": { 
->     "query" :"select * from people"
->   },
->   "then": { 
->     "rows" :[{"name":"Chris", "age":28}, {"name":"Alexandra", "age":24}] ,
->     "column_types" : { "name" : "varchar" , "age": "int"}
->   }
-> }
-
+```json
+ {
+   "when": { 
+     "query" :"select * from people"
+   },
+   "then": { 
+     "rows" :[{"name":"Chris", "age":28}, {"name":"Alexandra", "age":24}] ,
+     "column_types" : { "name" : "varchar" , "age": "int"}
+   }
+ }
+```
 Where the types can be [CQL types](http://www.datastax.com/documentation/cql/3.1/cql/cql_reference/cql_data_types_c.html):
 * ascii
 * bigint
@@ -80,7 +81,9 @@ Where the types can be [CQL types](http://www.datastax.com/documentation/cql/3.1
 
 When priming for the same query with different consistencies be sure that two different primes do not overlap. E.g One prime for query X for consistencies ONE and TWO and another for the same query X with consistency TWO. This will result in the following error message and a HTTP 405.
 
-> { "errorMessage":"Conflicting Primes", "existingPrimes": ...}
+```json
+{ "errorMessage":"Conflicting Primes", "existingPrimes": ...}
+```
 
 ## Seeing your existing primes
 
