@@ -1,19 +1,61 @@
-# HowTo: Prime the cluster name 
+## HowTo: Prime the cluster name 
 
 If your application verifies the cluster name on connection you'll need to prime the cluster name. 
-The Java Datastax Driver looks in the system.local table for the clustername. This method has only been tested with the Java Datastax driver so may not work for others. If it doesn't work raise an issue and we'll fix it.
+The Java Datastax Driver looks in the system.local table for the cluster_name. This method has been tested with the Java Datastax drivers version 1 and 2. If you're using a different driver and want to see how it discovers the cluster_name so you can mock it you can see the queries it makes on startup by getting the recorded queries from Scassandra.
+
+### Java Datastax Version 2.*
 
 ```json
 {
-  "when":{"query":"SELECT * FROM system.local WHERE key='local'"},
-  "then":{"rows": 
-     [{ "cluster_name":"ACCluster",
-        "partitioner":"org.apache.cassandra.dht.Murmur3Partitioner",
-        "data_center":"dc1",
-        "rack":"rc1",
-        "tokens":["1743244960790844724"],
-        "release_version":"2.0.1"}],
-        "result":"success","column_types":{"tokens":"set"}}}
+  "when": {
+    "query": "SELECT * FROM system.local WHERE key='local'"
+  },
+  "then": {
+    "rows": [
+      {
+        "cluster_name": "ACCluster",
+        "partitioner": "org.apache.cassandra.dht.Murmur3Partitioner",
+        "data_center": "dc1",
+        "rack": "rc1",
+        "tokens": [
+          "1743244960790844724"
+        ],
+        "release_version": "2.0.1"
+      }
+    ],
+    "result": "success",
+    "column_types": {
+      "tokens": "set"
+    }
+  }
+}
+```
+
+Java Datastax Driver Version 1.*
+
+```json
+{
+  "when": {
+    "query": "SELECT cluster_name, data_center, rack, tokens, partitioner FROM system.local WHERE key='local'"
+  },
+  "then": {
+    "rows": [
+      {
+        "cluster_name": "custom cluster name",
+        "rack": "rc1",
+        "partitioner": "org.apache.cassandra.dht.Murmur3Partitioner",
+        "data_center": "dc1",
+        "tokens": [
+          "1743244960790844724"
+        ]
+      }
+    ],
+    "result": "success",
+    "column_types": {
+      "tokens": "Set"
+    }
+  }
+}
 ```
 
 The reason you need to prime more than just the cluster_name is that the Java Driver expects these fields to be there if there is a row in the system.local table and throws an IllegalArgumentException is they are missing. 
