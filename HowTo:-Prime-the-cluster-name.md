@@ -63,3 +63,22 @@ To get the value of cluster with the Java driver you call the following on your 
 cluster.getMetadata().getClusterName()
 ```
 Don't be fooled by the getClusterName on the cluster object. That is the name you built the object with.
+
+If you're using the Scassandra java client you'll need something like:
+
+```java
+ Map<String, ColumnTypes> columnTypes = ImmutableMap.of("tokens",ColumnTypes.Set);
+        String query = "SELECT cluster_name, data_center, rack, tokens, partitioner FROM system.local WHERE key='local'";
+        Map<String, Object> row = new HashMap<>();
+        row.put("cluster_name", CUSTOM_CLUSTER_NAME);
+        row.put("partitioner","org.apache.cassandra.dht.Murmur3Partitioner");
+        row.put("data_center","dc1");
+        row.put("tokens", Sets.newHashSet("1743244960790844724"));
+        row.put("rack","rc1");
+        PrimingRequest prime = PrimingRequest.builder()
+                .withQuery(query)
+                .withColumnTypes(columnTypes)
+                .withRows(row)
+                .build();
+        primingClient.prime(prime);
+```
