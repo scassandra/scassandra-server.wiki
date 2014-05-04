@@ -29,7 +29,7 @@ The Java Datastax Driver looks in the system.local table for the cluster_name. T
 }
 ```
 
-Java Datastax Driver Version 1.*
+###Java Datastax Driver Version 1.*
 
 ```json
 {
