@@ -29,4 +29,6 @@ java.lang.NoSuchFieldError: INSTANCE
 
 Use 4.3.3 of http client. 
 E.g add this to your gradle:
+```
 compile 'org.apache.httpcomponents:httpclient:4+'
+```
