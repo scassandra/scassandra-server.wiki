@@ -9,6 +9,7 @@ So far I've always upgraded the version of HTTP client to 4.3+ and it hasn't aff
 
 ###Example error:
 
+```
 java.lang.NoSuchFieldError: INSTANCE
 	at org.apache.http.impl.io.DefaultHttpRequestWriterFactory.<init>(DefaultHttpRequestWriterFactory.java:52)
 	at org.apache.http.impl.io.DefaultHttpRequestWriterFactory.<init>(DefaultHttpRequestWriterFactory.java:56)
@@ -23,7 +24,7 @@ java.lang.NoSuchFieldError: INSTANCE
 	at org.apache.http.impl.client.HttpClientBuilder.build(HttpClientBuilder.java:726)
 	at org.apache.http.impl.client.HttpClients.createDefault(HttpClients.java:58)
 	at org.scassandra.http.client.PrimingClient.<init>(PrimingClient.java:26)
-
+```
 ###Solution
 
 Use 4.3.3 of http client. 
