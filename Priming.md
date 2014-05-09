@@ -1,8 +1,11 @@
 Scassandra opens a second port for priming and activity capture. 
 
-http://host:adminPort/prime-single is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
 
-## Priming a successful response:
+#Priming Queries
+
+http://host:adminPort/prime-query-single is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
+
+## Query Priming: Successful response:
 ```json
  {
    "when": { 
@@ -14,7 +17,7 @@ http://host:adminPort/prime-single is the endpoint for priming. To create primes
  }
 ```
 
-## Priming specific consistencies
+## Query Priming: Specific consistencies
 
 ```json
  {
@@ -27,7 +30,7 @@ http://host:adminPort/prime-single is the endpoint for priming. To create primes
    }
  }
 ```
-## Priming an unsuccessful response: 
+## Query Priming: Unsuccessful response: 
 
 By default the above priming primes for queries regardless of consistency.
 
@@ -92,3 +95,5 @@ When priming for the same query with different consistencies be sure that two di
 Do a GET to http://host:adminPort/prime-single
 
 This will include a list of all primes you have sent to the server with the defaults filled in.
+
+#Priming Prepared Statements
