@@ -1,6 +1,3 @@
-Scassandra opens a second port for priming and activity capture. 
-
-
 #Priming Queries
 
 http://host:adminPort/prime-query-single is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
