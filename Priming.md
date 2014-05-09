@@ -94,3 +94,14 @@ Do a GET to http://host:adminPort/prime-single
 This will include a list of all primes you have sent to the server with the defaults filled in.
 
 #Priming Prepared Statements
+## Successful response
+```json
+ {
+   "when": { 
+     "query" :"select * from people"
+   },
+   "then": { 
+     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
+   }
+ }
+```
