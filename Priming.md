@@ -2,7 +2,7 @@
 
 http://host:adminPort/prime-query-single is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
 
-## Query Priming: Successful response
+## Successful response
 ```json
  {
    "when": { 
@@ -14,7 +14,7 @@ http://host:adminPort/prime-query-single is the endpoint for priming. To create 
  }
 ```
 
-## Query Priming: Specific consistencies
+## Specific consistencies
 
 ```json
  {
@@ -27,7 +27,7 @@ http://host:adminPort/prime-query-single is the endpoint for priming. To create 
    }
  }
 ```
-## Query Priming: Unsuccessful response:
+## Unsuccessful response:
 
 By default the above priming primes for queries regardless of consistency.
 
@@ -47,7 +47,7 @@ Where result can be:
 * write_request_timeout
 * unavailable
 
-## Priming column types
+## Column types
 
 By default all column types are varchars. To specify a specific column type add the column_types object to your then object.
 
