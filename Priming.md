@@ -153,3 +153,23 @@ Here is an example of priming both the types of the variables (the ?s) and the c
 Drivers will use the variable_type information to process it when you come to executed your preparaed statement. The Java Driver will throw an exception if what you pass to bind fails to match the types of what Cassandra indicated the ?s types were.
 
 The order if the types in the variable_types array should match the order of the ?s in the query.
+
+## Unsuccessful response:
+
+Just like queries you can prime unsuccessful responses for prepared statements.
+
+```json
+ {
+   "when": { 
+     "query" :"select * from people where name = ?"
+   }, 
+   "then": { 
+     "result" : "read_request_timeout" 
+   }
+}
+```
+
+Where result can be:
+* read_request_timeout
+* write_request_timeout
+* unavailable
