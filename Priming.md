@@ -129,7 +129,12 @@ uuid_column, varchar_column, timeuuid_column, inet_column) = (?,?,?,?,?,?,?,?,?)
 }
 ```
 
-Drivers will use the variable_type information to process it when you come to executed your preparaed statement. The Java Driver will throw an exception if what you pass to bind fails to match the types of what Cassandra indicated the ?s types were.
+Here is an example of the priming the variable_types and the column_types of the rows that you prime:
+
+```json
+```
+
+Drivers will use the variable_type information to process it when you come to execute your preparaed statement. The Java Driver will throw an exception if what you pass to bind fails to match the types of what Cassandra indicated the ?s types were.
 
 The order if the types in the variable_types array should match the order of the ?s in the query.
 
