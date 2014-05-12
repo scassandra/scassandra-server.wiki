@@ -1,4 +1,4 @@
-# Type mismatch
+## Type mismatch
 
 If there is discrepancy between any row values and its column type, scassandra-server responds with ```Bad Request``. The response body contains all detected type mismatches.
 
