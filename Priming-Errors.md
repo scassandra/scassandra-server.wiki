@@ -1,6 +1,6 @@
 # Type mismatch
 
-If there is discrepancy between row values and their column types, scassandra-server responds with Bad Request response. The body of the response contains any such detected type mismatch.
+If there is discrepancy between any row values and its column type, scassandra-server responds with ```Bad Request``. The response body contains all detected type mismatches.
 
 Example request:
 ```json
