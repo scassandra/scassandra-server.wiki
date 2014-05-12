@@ -1,6 +1,8 @@
 #Priming Queries
-
-http://host:adminPort/prime-query-single is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
+```
+http://host:adminPort/prime-query-single 
+```
+is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
 
 ## Successful response
 ```json
