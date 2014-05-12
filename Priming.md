@@ -111,8 +111,8 @@ Here is an example of priming both the types of the variables (the ?s) and the c
 ```json
 {
    "when":{
-      "query":"insert into people(ascii, blob, boolean, timestamp, 
-uuid, varchar, timeuuid, inet) = (?,?,?,?,?,?,?,?,?)"
+      "query":"insert into people(ascii_column, blob_column, boolean_column, timestamp_column, 
+uuid_column, varchar_column, timeuuid_column, inet_column) = (?,?,?,?,?,?,?,?,?)"
    },
    "then":{
       "variable_types":[
