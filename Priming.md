@@ -98,14 +98,56 @@ GET on http://host:adminPort/prime-query-single
 This will include a list of all primes you have sent to the server with the defaults filled in.
 
 #Priming Prepared Statements
-## Successful response
-```json
- {
-   "when": { 
-     "query" :"select * from people"
-   },
-   "then": { 
-     "rows" :[{"name":"Chris", "age":"28"}, {"name":"Alexandra", "age":"24"}] 
-   }
- }
+
 ```
+POST on http://[host]:[admin-port]/prime-prepared-single 
+```
+Priming prepared statements is more complex than queries as the types of the variables need to be defined and the types of the columns in the result. If you fail to provide either the variable_types or column_types everything defaults to varchar.
+
+## Successful response
+
+Here is an example of priming both the types of the variables (the ?s) and the column types in the result.
+
+```json
+{
+   "when":{
+      "query":"insert into people(ascii, blob, boolean, timestamp, uuid, varchar, timeuuid, inet) = (?,?,?,?,?,?,?,?,?)"
+   },
+   "then":{
+      "rows":[
+         {
+            "timestamp":1399894697382,
+            "uuid":"88f816c6-aa25-4fe4-bb49-1524ebf85f57",
+            "timeuuid":"e91c80a0-d9c9-11e3-8992-e99062196964",
+            "ascii":"ascii",
+            "boolean":true,
+            "inet":"127.0.0.1",
+            "varchar":"varchar",
+            "blob":"0x"
+         }
+      ],
+      "variable_types":[
+         "ascii",
+         "blob",
+         "boolean",
+         "timestamp",
+         "uuid",
+         "varchar",
+         "timeuuid",
+         "inet"
+      ],
+      "column_types":{
+         "timestamp":"timestamp",
+         "uuid":"uuid",
+         "timeuuid":"timeuuid",
+         "ascii":"ascii",
+         "boolean":"boolean",
+         "inet":"inet",
+         "varchar":"varchar",
+         "blob":"blob"
+      }
+   }
+}
+```
+
+Drivers will use the variable_type information to process it when you come to executed your preparaed statement. The Java Driver will throw an exception if what you pass to bind fails to match the types of what Cassandra indicated the ?s types were.
