@@ -1,8 +1,8 @@
 #Priming Queries
 ```
-http://host:adminPort/prime-query-single 
+POST on http://[host]:[admin-port]/prime-query-single 
 ```
-is the endpoint for priming. To create primes send an HTTP POST with the following JSON payload:
+is the endpoint for priming. The post body should contain the following JSON payload:
 
 ## Successful response
 ```json
@@ -91,7 +91,9 @@ When priming for the same query with different consistencies be sure that two di
 
 ## Seeing your existing primes
 
-Do a GET to http://host:adminPort/prime-single
+```
+GET on http://host:adminPort/prime-query-single 
+```
 
 This will include a list of all primes you have sent to the server with the defaults filled in.
 
