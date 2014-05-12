@@ -115,18 +115,6 @@ Here is an example of priming both the types of the variables (the ?s) and the c
 uuid, varchar, timeuuid, inet) = (?,?,?,?,?,?,?,?,?)"
    },
    "then":{
-      "rows":[
-         {
-            "timestamp":1399894697382,
-            "uuid":"88f816c6-aa25-4fe4-bb49-1524ebf85f57",
-            "timeuuid":"e91c80a0-d9c9-11e3-8992-e99062196964",
-            "ascii":"ascii",
-            "boolean":true,
-            "inet":"127.0.0.1",
-            "varchar":"varchar",
-            "blob":"0x"
-         }
-      ],
       "variable_types":[
          "ascii",
          "blob",
@@ -136,17 +124,7 @@ uuid, varchar, timeuuid, inet) = (?,?,?,?,?,?,?,?,?)"
          "varchar",
          "timeuuid",
          "inet"
-      ],
-      "column_types":{
-         "timestamp":"timestamp",
-         "uuid":"uuid",
-         "timeuuid":"timeuuid",
-         "ascii":"ascii",
-         "boolean":"boolean",
-         "inet":"inet",
-         "varchar":"varchar",
-         "blob":"blob"
-      }
+      ]
    }
 }
 ```
