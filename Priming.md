@@ -104,6 +104,8 @@ POST on http://[host]:[admin-port]/prime-prepared-single
 ```
 Priming prepared statements is more complex than queries as the types of the variables need to be defined and the types of the columns in the result. If you fail to provide either the variable_types or column_types everything defaults to varchar.
 
+It is currently not possible to prime based on variable values when the prepared statement is executed.
+
 ## Successful response
 
 Here is an example of priming both the types of the variables (the ?s) and the column types in the result.
