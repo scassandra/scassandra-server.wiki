@@ -1,6 +1,6 @@
 * [Getting started](https://github.com/scassandra/scassandra-server/wiki/Getting-Started)
 * [Priming queries](https://github.com/scassandra/scassandra-server/wiki/Priming-Queries)
-https://github.com/scassandra/scassandra-server/wiki/Priming-Prepared-Statements
+* [Priming prepared statements](https://github.com/scassandra/scassandra-server/wiki/Priming-Prepared-Statements)
 * [Errors when priming](https://github.com/scassandra/scassandra-server/wiki/Priming-Errors)
 * [Activity Verification](https://github.com/scassandra/scassandra-server/wiki/Activity-Verification)
 * [Gotchas] (https://github.com/scassandra/scassandra-server/wiki/Gotchas)
