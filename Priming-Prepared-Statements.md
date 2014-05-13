@@ -33,6 +33,25 @@ uuid_column, varchar_column, timeuuid_column, inet_column) = (?,?,?,?,?,?,?,?,?)
 Here is an example of the priming the variable_types and the column_types of the rows that you prime:
 
 ```json
+{
+  "when": {
+    "query": "select * from people"
+  },
+  "then": {
+    "variable_types": [
+      "varchar"
+    ],
+    "rows": [
+      {
+        "name": "Chris"
+      }
+    ],
+    "result": "success",
+    "column_types": {
+      "name": "varchar"
+    }
+  }
+}
 ```
 
 Drivers will use the variable_type information to process it when you come to execute your preparaed statement. The Java Driver will throw an exception if what you pass to bind fails to match the types of what Cassandra indicated the ?s types were.
