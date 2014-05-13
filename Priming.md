@@ -97,6 +97,12 @@ GET on http://[host]:[admin-port]/prime-query-single
 
 This will include a list of all primes you have sent to the server with the defaults filled in.
 
+## Deleting all query primes
+
+```
+DELETE on http://[host]:[admin-port]/prime-query-single 
+```
+
 #Priming Prepared Statements
 
 ```
@@ -159,3 +165,9 @@ Where result can be:
 * read_request_timeout
 * write_request_timeout
 * unavailable
+
+## Deleting all prepared statement primes
+
+```
+DELETE on http://[host]:[admin-port]/prime-prepared-single 
+```
