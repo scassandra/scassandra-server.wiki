@@ -1,5 +1,3 @@
-Scassandra opens a second port for priming and activity capture. 
-
 ## Verifying Queries
 To see the queries that have been executed by your application:
 ```
