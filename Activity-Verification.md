@@ -4,6 +4,7 @@ Scassandra opens a second port for priming and activity capture.
 To see the queries that have been executed by your application:
 ```
 GET on http://[host]:[admin-port]/query 
+```
 
 The response will look like this:
 ```json
@@ -50,4 +51,11 @@ GET on http://[host]:[admin-port]/prepared-statement-execution
 ```
 The response will look like this:
 ```json
+[{
+  "preparedStatementText": "select * from people where name = ?",
+  "consistency": "ONE",
+  "variables": ["Chris"]
+}]
 ```
+Where variable are the values your application bound to the ?s.
+Be warned that if you haven't primed the prepared statement you won't get variable values.
