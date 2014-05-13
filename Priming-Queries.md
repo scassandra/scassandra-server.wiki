@@ -1,4 +1,3 @@
-#Priming Queries
 ```
 POST on http://[host]:[admin-port]/prime-query-single 
 ```
