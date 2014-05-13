@@ -27,6 +27,11 @@ The response will look like this:
 ```
 Where each object in the array contains the query text and the consistency. 
 
+To delete the recorded queries:
+```
+DELETE on http://[host]:[admin-port]/query 
+```
+
 ## Verifying Connections
 To see the connections that have been created by your application:
 ```
@@ -44,6 +49,10 @@ The response will look like this:
 ```
 Where the length of the array is the number of connections. Be aware most drivers make multiple connections so there is rarely a single connection.
 
+To delete the recorded connections:
+```
+DELETE on http://[host]:[admin-port]/connection 
+```
 ## Verifying prepared statements
 To see the prepared statements your application has executed:
 ```
@@ -59,3 +68,8 @@ The response will look like this:
 ```
 Where variable are the values your application bound to the ?s.
 Be warned that if you haven't primed the prepared statement you won't get variable values.
+
+To delete the recorded prepared statement executions:
+```
+DELETE on http://[host]:[admin-port]/prepared-statement-execution
+```
