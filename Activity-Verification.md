@@ -1,10 +1,11 @@
 Scassandra opens a second port for priming and activity capture. 
 
 ## Verifying Queries
+To see the queries that have been executed by your application:
+```
+GET on http://[host]:[admin-port]/query 
 
-http://host:adminPort/query is the endpoint for recorded queries.
-
-A GET will give you a response that looks like:
+The response will look like this:
 ```json
  [{
    "query": "SELECT * FROM system.schema_columns",
@@ -26,10 +27,11 @@ A GET will give you a response that looks like:
 Where each object in the array contains the query text and the consistency. 
 
 ## Verifying Connections
-
-http://host:adminPort/connection is the endpoint for recorded connections.
-
-A GET will give you a response that looks like:
+To see the connections that have been created by your application:
+```
+GET on http://[host]:[admin-port]/connection 
+```
+The response will look like this:
 ```json
  [{
    "result": "success"
@@ -40,3 +42,12 @@ A GET will give you a response that looks like:
  }]
 ```
 Where the length of the array is the number of connections. Be aware most drivers make multiple connections so there is rarely a single connection.
+
+## Verifying prepared statements
+To see the prepared statements your application has executed:
+```
+GET on http://[host]:[admin-port]/prepared-statement-execution
+```
+The response will look like this:
+```json
+```
