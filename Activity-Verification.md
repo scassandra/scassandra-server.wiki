@@ -64,7 +64,7 @@ The response will look like this:
   "variables": ["Chris"]
 }]
 ```
-Where variable are the values your application bound to the ?s.
+Where variables are the values your application bound to the ?s.
 Be warned that if you haven't primed the prepared statement you won't get variable values.
 
 To delete the recorded prepared statement executions:
