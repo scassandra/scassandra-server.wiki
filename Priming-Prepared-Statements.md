@@ -1,5 +1,3 @@
-#Priming Prepared Statements
-
 ```
 POST on http://[host]:[admin-port]/prime-prepared-single 
 ```
