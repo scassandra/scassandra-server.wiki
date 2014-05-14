@@ -79,13 +79,11 @@ Where result can be:
 * unavailable
 
 ## Seeing your existing primes
-NOT IMPLEMENTED YET. The URL will be:
 ```
 GET on http://[host]:[admin-port]/prime-prepared-single 
 ```
 
 ## Deleting all prepared statement primes
-
 ```
 DELETE on http://[host]:[admin-port]/prime-prepared-single 
 ```
