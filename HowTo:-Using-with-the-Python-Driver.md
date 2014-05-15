@@ -1,4 +1,4 @@
-The Python driver expects certain data to be in the system keyspace and fails if it isn't there.
+The Python driver expects certain data to be in the system keyspace and fails if it isn't there. If the queries the Python driver executes changes these primes will stop working.
 
 ```
 SELECT peer, data_center, rack, tokens, rpc_address, schema_version FROM system.peers
