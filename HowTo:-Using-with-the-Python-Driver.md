@@ -29,7 +29,9 @@ Requires:
       "partitioner": "org.apache.cassandra.dht.Murmur3Partitioner",
       "data_center": "dc1",
       "rack": "rc1",
-      "tokens": "List(1743244960790844724)",
+      "tokens": [
+          "1743244960790844724"
+        ],
       "release_version": "2.0.1"
     }],
     "result": "success",
