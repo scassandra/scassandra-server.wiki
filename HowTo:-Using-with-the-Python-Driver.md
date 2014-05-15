@@ -6,6 +6,8 @@ SELECT peer, data_center, rack, tokens, rpc_address, schema_version FROM system.
 
 -- Empty rows appears to work. No priming required.
 
+Query ran by the Python client:
+
 ```
 SELECT cluster_name, data_center, rack, tokens, partitioner, schema_version FROM system.local WHERE key='local'
 ```
@@ -49,6 +51,8 @@ Example prime:
   }
 }
 ```
+
+Query ran by the current Python driver:
 
 ```
 SELECT schema_version FROM system.local WHERE key='local'
