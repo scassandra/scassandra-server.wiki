@@ -4,17 +4,20 @@ Add the scassandra repo to your repositories:
 ```groovy
  repositories {
      maven {
-         url "https://raw.githubusercontent.com/scassandra/scassandra-repo/master/snapshots"
+         url "https://oss.sonatype.org/content/repositories/snapshots"
      }
  }
 ```
+
+Once we have a tagged released version this won't be required.
+
 Currently there is only a SNAPSHOT release.
 
 Then add the Scassandra Java client to your test dependencies. The Java client has Scassandra has a transitive dependency.
 
 ```groovy
  dependencies {
-     testCompile 'org.scassandra:java-client:0.0-SNAPSHOT'
+     testCompile 'org.scassandra:java-client:0.1-SNAPSHOT'
  }
 ```
 To see how to use Scassandra in your Java unit and integration tests see the following example project:
