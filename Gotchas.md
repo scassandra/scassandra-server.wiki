@@ -5,7 +5,7 @@ The priming client and activity client use 4.3+ of HTTP client. If your producti
 
 The Datastsax Java driver has a transitive dependency on HTTP client so this is likely to happen if you use version 1.* op the Java Driver as it depends on an old version.
 
-So far I've always upgraded the version of HTTP client to 4.3+ and it hasn't affected the Datastqax Java driver. However I realize upgrading production dependencies is not always possible and could release . 
+So far I've always upgraded the version of HTTP client to 4.3+ and it hasn't affected the Datastax Java driver. However I realize upgrading production dependencies is not always possible and could release . 
 
 ###Example error:
 
