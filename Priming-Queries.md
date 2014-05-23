@@ -63,8 +63,8 @@ By default all column types are varchars. To specify a specific column type add 
    }
  }
 ```
-Where the types can be [CQL types](http://www.datastax.com/documentation/cql/3.1/cql/cql_reference/cql_data_types_c.html):
-* ascii
+Where the types can be [CQL types (http://www.datastax.com/documentation/cql/3.1/cql/cql_reference/cql_data_types_c.html).
+###  ascii
 * bigint
 * blob
 * boolean
