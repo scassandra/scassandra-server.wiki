@@ -65,20 +65,25 @@ By default all column types are varchars. To specify a specific column type add 
 ```
 Where the types can be [CQL types (http://www.datastax.com/documentation/cql/3.1/cql/cql_reference/cql_data_types_c.html).
 ###  ascii
-* bigint
-* blob
-* boolean
-* counter
-* decimal
-* double
-* float
-* int
-* timestamp
-* uuid
-* varchar
-* varint
-* timeuuid
-* inet
+
+Priming via JSON:
+
+Priming via Java API:
+
+### bigint
+### blob
+### boolean
+### counter
+### decimal
+### double
+### float
+### int
+### timestamp
+### uuid
+### varchar
+### varint
+### timeuuid
+### inet
 
 ## Errors when priming
 
