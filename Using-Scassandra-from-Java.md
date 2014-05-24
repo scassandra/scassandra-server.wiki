@@ -41,7 +41,7 @@ If you have dependency clashes with Guava, Apache Http Client etc try the standa
 </dependency>
 ```
 
-
+### Example project
 To see how to use Scassandra in your Java unit and integration tests see the following example project:
 
 [Scassandra Java Example](https://github.com/chbatey/scassandra-example-java)
