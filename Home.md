@@ -4,8 +4,4 @@
 * [Gotchas] (https://github.com/scassandra/scassandra-server/wiki/Gotchas)
 
 ### The Scassandra REST API:
-* [Activity Verification](https://github.com/scassandra/scassandra-server/wiki/Activity-Verification)
-* [Priming queries](https://github.com/scassandra/scassandra-server/wiki/Priming-Queries)
-* [Priming prepared statements](https://github.com/scassandra/scassandra-server/wiki/Priming-Prepared-Statements)
-* [Errors when priming](https://github.com/scassandra/scassandra-server/wiki/Priming-Errors)
-* [HowTo: Prime the cluster name](https://github.com/scassandra/scassandra-server/wiki/HowTo:-Prime-the-cluster name)
+See the [scassandra server website](www.scassandra.org/scassandra-server).
