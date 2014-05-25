@@ -10,3 +10,9 @@
 * Added integration tests for java driver 1, java driver 2 and python driver
 * Added functionality to the Java Driver (probably needed for integration test
 * Checked in and green build
+
+```java
+    private static final Scassandra scassandraServer = ScassandraFactory.createServer(binaryPort, adminPort);
+    private static final PrimingClient primingClient = scassandraServer.primingClient();
+    private static final ActivityClient activityClient = scassandraServer.activityClient();
+```
