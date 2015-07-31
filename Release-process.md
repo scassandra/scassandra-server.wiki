@@ -1,20 +1,15 @@
-Server:
-Take the snapshot off the version
-Run: 
-```
-sbt publishM2 publishSigned 
-```
-to put into your local maven repo, this will also run all the tests.
+Uploading a snapshot:
 
-Client:
-Change to depend on the non-snapshot version
-Commit + run:
-```
- ./gradlew clean test release
-```
+./gradlew uploadArchives
 
-Go to central sonatype and close + release.
 
-Server: Commit, then upgrade to new snapshot, Commit
+Releasing:
 
-TODO: Find the equiv of the gradle release plugin for the server
+./gradlew release
+
+
+Uploading to maven central:
+
+Checkout your release tag and run:
+
+./gradlew uploadArchives
